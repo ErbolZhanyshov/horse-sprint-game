@@ -2,8 +2,12 @@
 
 At-Yarış is a 3D horse racing game developed with **Unity and C#**, inspired by the traditional Kyrgyz horse racing culture. The project focuses on game logic, player interaction, race management, and gameplay systems.
 
-\<p align="center">   \<img src="images/at_jarysh.png" width="800" alt="At-Yarış Gameplay"> \</p>
-\<p align="center">   \<img src="images/at_jarysh2.png" width="800" alt="At-Yarış Gameplay"> \</p>
+<p align="center">
+  <img src="images/at_jarysh.png" width="800" alt="At-Yarış gameplay">
+</p>
+<p align="center">
+  <img src="images/at_jarysh2.png" width="800" alt="At-Yarış gameplay">
+</p>
 
 ## 🎮 Features
 
