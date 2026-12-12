@@ -1,9 +1,44 @@
-# Horse Sprint Game
+# 🐎 At-Yarış – Kyrgyz Horse Racing Game
 
-This public repository contains the Unity C# source code and project configuration only.
+At-Yarış is a 3D horse racing game developed with **Unity and C#**, inspired by the traditional Kyrgyz horse racing culture. The project focuses on game logic, player interaction, race management, and gameplay systems.
 
-- Unity version: 6000.6.10f1
-- Included: `Assets/Scripts`, `Packages`, and `ProjectSettings`
-- Not included: scenes, models, textures, audio, animations, or other game assets
+\<p align="center">   \<img src="images/at-yaris.png" width="800" alt="At-Yarış Gameplay"> \</p>
 
-This is not a standalone playable project. Game assets are excluded to avoid redistributing third-party content; restore them separately only when you have the appropriate rights.
+## 🎮 Features
+
+- **Horse Movement:** Programmed horse movement and racing mechanics.
+- **Race Management:** Controls race flow and manages gameplay states.
+- **Camera System:** Follows the racing action and provides a dynamic gameplay perspective.
+- **Gameplay Logic:** Handles interactions and behaviors during the race.
+- **Animal AI:** Implements behavior systems for in-game animals.
+- **Spectator System:** Manages spectator behaviors and interactions.
+- **Game Environment Logic:** Controls the placement and organization of gameplay elements.
+
+## 🛠️ Technologies
+
+- Unity
+- C#
+- Git & GitHub
+
+## 📂 Project Structure
+
+```text
+Assets/
+├── Scripts/
+│   ├── Horse/
+│   ├── Race/
+│   ├── Camera/
+│   ├── AI/
+│   └── Environment/
+├── Scenes/
+└── Resources/
+```
+
+
+## 🎯 Project Goal
+
+The goal of At-Yarış is to combine traditional Kyrgyz horse racing with interactive gameplay while developing game programming concepts and systems using Unity and C#.
+
+---
+
+**Developed with Unity and C#**
